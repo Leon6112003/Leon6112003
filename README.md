@@ -22,7 +22,7 @@ I'm looking for an AI/ML engineering internship from May to August 2027.
 ## Skills
 
 - **LLM and AI:** RAG with source citation, local LLMs (Ollama), speech-to-text (Whisper), prompt-injection defence, benchmark evaluation
-- **Languages:** Python, GDScript, JavaScript (Node.js)
+- **Programming:** Python, GDScript, JavaScript (Node.js)
 - **Machine learning (coursework):** classification, cross-validation, feature engineering, data leakage
 - **Tools:** Git and GitHub, automated testing, Godot 4, Claude Code
 - **Product:** app flows, business plans, pitch decks
