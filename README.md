@@ -7,7 +7,7 @@ I'm looking for an AI/ML engineering internship from May to August 2027.
 ## What I'm working on
 
 - **ORACLE**, the offline RAG help assistant in my game Last Station. It retrieves from 31 manual pages, answers rule questions with code, and cites the source page in every answer.
-- Intelligent Systems and Applications (CSC493) at KMUTT.
+- Learning machine learning: preparing for my KMUTT Machine Learning course with a small project that trains a question router for ORACLE.
 - Building and testing with Claude Code as my coding agent.
 
 ## Featured projects
