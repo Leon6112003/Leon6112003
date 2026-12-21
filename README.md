@@ -2,7 +2,7 @@
 
 I'm a third-year Computer Science student at KMUTT in Bangkok. I build LLM applications that give reliable answers: they cite their sources, check rules with code, and treat AI output as untrusted.
 
-I'm looking for an AI/ML engineering internship from May to July 2027.
+I'm looking for an AI/ML engineering internship from May to August 2027.
 
 ## What I'm working on
 
@@ -16,7 +16,7 @@ I'm looking for an AI/ML engineering internship from May to July 2027.
 |---|---|---|
 | [Last Station](https://github.com/Leon6112003/last-station) | A first-person repair puzzle game with ORACLE, an offline RAG help assistant. ORACLE solved 111 of 120 benchmark questions, and 98 prompt-injection checks left the game state unchanged. Team of 2, I led development. | Godot 4, GDScript, Ollama, Whisper |
 | [Spaceship Titanic EDA](https://github.com/Leon6112003/csc345-spaceship-titanic-eda) | Team analysis of Kaggle's Spaceship Titanic data for CSC345 Data Science. My part was the presentations. | Python, Jupyter |
-| Medora | An agentic hospital referral app for the NTT DATA Innovation Challenge 2026 final round. I designed the app flow for four user roles and wrote the business plan and pitch deck. | App flow, business plan |
+| Medora | An agentic hospital referral app for the NTT DATA Innovation Challenge 2026 final round (top 7 of 528 teams). I designed the app flow for four user roles and wrote the business plan and pitch deck. | App flow, business plan |
 | [MecCog Step 1](https://github.com/Leon6112003/meccog-4936721) | Evidence for an APOE4 hypothesis, taken from 4 papers with Claude Code and reviewed by me. Every quote was checked against PubMed. | Claude Code |
 
 ## Skills
