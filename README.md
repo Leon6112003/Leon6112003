@@ -2,7 +2,7 @@
 
 I'm a third-year Computer Science student at KMUTT in Bangkok. I build LLM applications that give reliable answers: they cite their sources, check rules with code, and treat AI output as untrusted.
 
-I'm looking for an AI/ML engineering internship from May to August 2027.
+I'm looking for an AI/ML engineering internship from June to August 2027.
 
 ## What I'm working on
 
